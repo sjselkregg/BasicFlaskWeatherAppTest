@@ -3,7 +3,7 @@ from flask import Flask, jsonify, request, render_template
 import requests
 
 try:
-    # Load .env if present
+    #Load .env if present
     from dotenv import load_dotenv  # type: ignore
     load_dotenv()
 except Exception:
@@ -83,4 +83,3 @@ def create_app():
 if __name__ == "__main__":
     app = create_app()
     app.run(host="0.0.0.0", port=int(os.getenv("PORT", 5000)), debug=True)
-
